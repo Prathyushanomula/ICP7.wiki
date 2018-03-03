@@ -1,4 +1,4 @@
-Welcome to the ICP7 wiki!
+### Welcome to the ICP7 wiki!
 
 Creating firebase account enable authentication using email and password:
 
